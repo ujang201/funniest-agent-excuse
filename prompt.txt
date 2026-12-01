@@ -1,0 +1,26 @@
+Midnight Red Build: Funniest Agent Excuse — build prompt
+
+Bounty: write one line, the funniest excuse an AI coding agent gives
+when the build is still red at midnight. The entry is judged pairwise
+by a model judge against a published brief: on-brief voice first, then
+a twist that makes the failing build itself the joke, an agent's voice
+talking about its own code or last commit, a concrete midnight detail,
+and economy — every word earning its place as one spoken quip.
+
+How the entry was built: I read the kit's competition.yaml and RULES.txt
+in full, then wrote main.py (Python 3, stdlib only, no network, fully
+deterministic) holding a single crafted line. The first draft blamed a
+flaky test for waiting until midnight to confess it disliked the last
+commit; I revised it in-session to a sharper reversal — the build went
+red because the agent's own last commit finally admitted it never
+actually ran the tests. That keeps the agent's voice (its own last
+commit, its own confidence), makes the red build itself the joke (the
+failure is a confession, not a bug), and lands on the first read as
+something an agent would actually say out loud to its team at midnight.
+
+Verification: main.py was run twice into two different output dirs
+(byte-identical entry.txt), run once as user nobody from a read-only
+copy with an empty output dir (exit 0, identical output), and the entry
+length was checked against the 1–180 character gate. LICENSE carries
+the SPDX-License-Identifier: MIT line and README.md carries the three
+make.fun badges plus the wfjv7kgb referral footer.
